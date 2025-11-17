@@ -1,0 +1,45 @@
+advisorelevate/
+│
+├── index.html
+├── pricing.html
+├── portal.html
+├── ops.html
+├── trust.html
+│
+├── styles/
+│   ├── global.css
+│   ├── pricing.css
+│   ├── ops.css
+│   ├── trust.css
+│   └── portal.css
+│
+├── scripts/
+│   ├── main.js
+│   ├── pricing.js
+│   ├── portal.js
+│   ├── ops.js
+│   ├── trust.js
+│   └── utils.js
+│
+├── assets/
+│   ├── logo/
+│   │   └── ae-logo.svg
+│   ├── icons/
+│   │   ├── shield.svg
+│   │   ├── gauge.svg
+│   │   └── orb.svg
+│   ├── images/
+│   │   ├── hero-bg.png
+│   │   ├── hologram.png
+│   │   └── 3d-diagram.png
+│   └── charts/
+│       └── trust-meter-base.png
+│
+└── api/
+    ├── recession.js               ← FRED + fallback mode
+    ├── forecast.js                ← Predictive ARR + linear regression
+    ├── trust-metrics.js           ← Trust Portal API
+    ├── alerts.js                  ← Ops panel alerts
+    ├── billing.js                 ← Stripe/LemonSqueezy ready
+    ├── sdr.js                     ← AI SDR pipeline mock
+    └── health.js                  ← Vercel health check
